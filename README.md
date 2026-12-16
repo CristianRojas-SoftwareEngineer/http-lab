@@ -6,7 +6,7 @@ Laboratorio del curso **Construcción de Hackbots de IA para Pentesting Web**, e
 
 ## Cómo empezar
 
-Sigue la **guía de arranque**: es la primera sección de la guía del participante del módulo 1, en la rama [`guias`](https://github.com/CristianRojas-SoftwareEngineer/http-lab/tree/guias). Explica qué instalar, cómo descargar este proyecto, cómo abrirlo en VS Code y cómo comprobar que funciona.
+Sigue la **guía de arranque**: está en la **Guía del alumno** del módulo 1, después del punto de partida y antes de la actividad, en la rama [`guias`](https://github.com/CristianRojas-SoftwareEngineer/http-lab/tree/guias). Explica qué instalar, cómo descargar este proyecto, cómo abrirlo en VS Code y cómo comprobar que funciona.
 
 ## Qué contiene
 
