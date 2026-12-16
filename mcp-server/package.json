@@ -1,0 +1,12 @@
+{
+  "name": "http-lab-mcp-server",
+  "version": "1.0.0",
+  "description": "Servidor MCP elemental del laboratorio http-lab (módulo 5).",
+  "type": "module",
+  "private": true,
+  "main": "server.js",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.0.0"
+  }
+}

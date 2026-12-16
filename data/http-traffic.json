@@ -1,0 +1,410 @@
+[
+  {
+    "timestamp": "2026-12-01T10:02:28Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 205,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:06:03Z",
+    "method": "GET",
+    "path": "/api/v1/catalog",
+    "status": 404,
+    "duration_ms": 14,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:07:08Z",
+    "method": "GET",
+    "path": "/api/products/999",
+    "status": 404,
+    "duration_ms": 22,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:09:37Z",
+    "method": "GET",
+    "path": "/api/reports/monthly",
+    "status": 200,
+    "duration_ms": 3055,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:10:24Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 3,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:13:24Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 160,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:15:00Z",
+    "method": "GET",
+    "path": "/favicon.ico",
+    "status": 404,
+    "duration_ms": 2,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:18:55Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 6,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T10:21:58Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 16,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:24:27Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 99,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:27:22Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 80,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:28:32Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 58,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:29:31Z",
+    "method": "GET",
+    "path": "/api/products/12",
+    "status": 200,
+    "duration_ms": 76,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:31:26Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 53,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:35:01Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 11,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T10:36:02Z",
+    "method": "GET",
+    "path": "/admin",
+    "status": 401,
+    "duration_ms": 15,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:38:40Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 55,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:42:19Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 137,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:44:54Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 1094,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:45:14Z",
+    "method": "GET",
+    "path": "/api/reports/monthly",
+    "status": 200,
+    "duration_ms": 2634,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:48:07Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 1211,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:49:49Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 78,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:52:14Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 1173,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:52:38Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 115,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T10:53:26Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 30,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T10:55:18Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 88,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T10:59:10Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 40,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T11:02:56Z",
+    "method": "GET",
+    "path": "/api/products/12",
+    "status": 200,
+    "duration_ms": 63,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:04:34Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 983,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:05:55Z",
+    "method": "GET",
+    "path": "/api/v1/catalog",
+    "status": 404,
+    "duration_ms": 20,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:06:29Z",
+    "method": "GET",
+    "path": "/api/products/12",
+    "status": 200,
+    "duration_ms": 47,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:07:50Z",
+    "method": "PUT",
+    "path": "/api/products/12",
+    "status": 200,
+    "duration_ms": 85,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:10:35Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 4,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T11:11:15Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 23,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T11:11:56Z",
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "duration_ms": 52,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:15:23Z",
+    "method": "GET",
+    "path": "/admin",
+    "status": 401,
+    "duration_ms": 6,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:17:47Z",
+    "method": "GET",
+    "path": "/admin",
+    "status": 401,
+    "duration_ms": 9,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:21:35Z",
+    "method": "GET",
+    "path": "/old-home",
+    "status": 301,
+    "duration_ms": 8,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:22:12Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 129,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:25:46Z",
+    "method": "GET",
+    "path": "/api/products/999",
+    "status": 404,
+    "duration_ms": 24,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T11:28:22Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 150,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:31:58Z",
+    "method": "GET",
+    "path": "/api/reports/monthly",
+    "status": 200,
+    "duration_ms": 2732,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T11:32:50Z",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 153,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T11:33:42Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 209,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T11:36:50Z",
+    "method": "GET",
+    "path": "/old-home",
+    "status": 301,
+    "duration_ms": 5,
+    "user_agent": "python-requests/2.32.3"
+  },
+  {
+    "timestamp": "2026-12-01T11:39:11Z",
+    "method": "GET",
+    "path": "/admin",
+    "status": 401,
+    "duration_ms": 7,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:41:51Z",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 165,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T11:42:53Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 83,
+    "user_agent": "curl/8.5.0"
+  },
+  {
+    "timestamp": "2026-12-01T11:44:20Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 6,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  {
+    "timestamp": "2026-12-01T11:46:55Z",
+    "method": "GET",
+    "path": "/api/products",
+    "status": 200,
+    "duration_ms": 59,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  },
+  {
+    "timestamp": "2026-12-01T11:49:50Z",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "duration_ms": 11,
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)"
+  }
+]

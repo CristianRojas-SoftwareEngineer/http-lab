@@ -1,0 +1,15 @@
+{
+  "name": "http-lab",
+  "version": "1.0.0",
+  "description": "Proyecto de laboratorio del curso Construcción de Hackbots de IA para Pentesting Web (primera etapa).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "summary": "node src/traffic-summary.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
